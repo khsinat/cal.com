@@ -3,7 +3,9 @@ import path from "path";
 import { defineConfig } from "vite";
 
 import viteBaseConfig from "../vite.config";
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 // https://vitejs.dev/config/
 export default defineConfig({
   ...viteBaseConfig,
