@@ -18,11 +18,11 @@
     "@types/mailparser": "^3.4.0"
   },
   "scripts": {
-    "build": "next build",
-    "dev": "next dev -p 3005",
+    "build": "node init && next build",
+    "dev": "node init && next dev -p 3005",
     "format": "npx prettier . --write",
     "lint": "eslint . --ext .ts,.js,.tsx,.jsx",
     "lint:fix": "eslint . --ext .ts,.js,.tsx,.jsx --fix",
-    "start": "next start"
+    "start": "node init && next start"
   }
 }
